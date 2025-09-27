@@ -7,3 +7,4 @@
 # stockbazar
 # stockbazar
 # stockbazar
+# setup
